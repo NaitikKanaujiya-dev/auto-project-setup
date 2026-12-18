@@ -1,0 +1,15 @@
+# Auto Project Setup CLI
+
+A lightweight Python command-line tool that automatically creates a clean starter structure for new coding projects in one second.
+
+## What It Creates
+- `src/main.py` — Starter Python file
+- `tests/` — Folder for test files
+- `docs/` — Folder for documentation
+- `README.md` — Project overview file
+- `.gitignore` — Common ignored files for Python and macOS
+
+## How to Run
+```bash
+python3 setup_tool.py my-new-project 
+'''
